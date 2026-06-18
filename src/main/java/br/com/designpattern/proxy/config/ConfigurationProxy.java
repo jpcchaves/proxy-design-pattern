@@ -2,14 +2,12 @@ package br.com.designpattern.proxy.config;
 
 import br.com.designpattern.proxy.service.ConfigurationDummyService;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.context.annotation.Primary;
 import org.springframework.context.support.GenericApplicationContext;
 import org.springframework.stereotype.Component;
 
 import java.util.concurrent.atomic.AtomicReference;
 
 @Slf4j
-@Primary
 @Component
 public class ConfigurationProxy extends ConfigurationDummyService {
 

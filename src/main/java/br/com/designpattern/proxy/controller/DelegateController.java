@@ -2,6 +2,7 @@ package br.com.designpattern.proxy.controller;
 
 import br.com.designpattern.proxy.config.ConfigurationProxy;
 import br.com.designpattern.proxy.service.ConfigurationDummyService;
+import br.com.designpattern.proxy.service.IServiceDummy;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.ApplicationContext;
 import org.springframework.http.ResponseEntity;
@@ -18,9 +19,13 @@ public class DelegateController {
 
     private final ConfigurationProxy proxy;
     private final ApplicationContext applicationContext;
-    private final ConfigurationDummyService service;
+    private final IServiceDummy service;
 
-    public DelegateController(ConfigurationProxy proxy, ApplicationContext applicationContext, ConfigurationDummyService service) {
+    public DelegateController(
+            ConfigurationProxy proxy,
+            ApplicationContext applicationContext,
+            IServiceDummy service
+    ) {
         this.proxy = proxy;
         this.applicationContext = applicationContext;
         this.service = service;
